@@ -21,7 +21,7 @@ I'm interested in software development, particularly backend development, and en
 
 ## Projects
 
-### Travlr Getaways — Full-Stack Web Application
+### Travlr Getaways - Full-Stack Web Application
 
 A travel application developed with a customer-facing website and an Angular administrator dashboard.
 
@@ -31,7 +31,7 @@ A travel application developed with a customer-facing website and an Angular adm
 
 [View Project](https://github.com/sudarshan-acharya/cs465-fullstack)
 
-### Event Tracking — Android Application
+### Event Tracking - Android Application
 
 An Android application developed using Java and SQLite for managing scheduled events.
 
